@@ -126,6 +126,8 @@ Most data-quality tools break on Arabic. This system is built for it:
 
 ## Run Locally
 
+Requires Python 3.12 — the same version the CI and the live deployment run.
+
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
